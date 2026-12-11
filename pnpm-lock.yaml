@@ -9,11 +9,11 @@ importers:
   .:
     devDependencies:
       '@tnotesjs/kb':
-        specifier: ^0.5.8
-        version: 0.5.8
+        specifier: ^0.5.9
+        version: 0.5.9
       '@tnotesjs/ssg':
-        specifier: ^0.4.11
-        version: 0.4.11(@types/markdown-it@14.2.0)(sass@1.108.1)(yaml@2.9.0)
+        specifier: ^0.4.12
+        version: 0.4.12(@types/markdown-it@14.2.0)(sass@1.108.1)(yaml@2.9.0)
 
 packages:
 
@@ -828,8 +828,8 @@ packages:
   '@shikijs/vscode-textmate@10.1.0':
     resolution: {integrity: sha512-cVBuhDQjBZaNMTwBquYfPydrUP+E3hE6oYGasx8h6ZrODIM7/r+gxLDXdd66oszbrggZHEntdE6j+5gYIVyMWQ==}
 
-  '@tnotesjs/kb@0.5.8':
-    resolution: {integrity: sha512-nn4LJpyCmtuRLMiRDmXXVEbUu+01npJnkrIPECHVgVlAILNo6wpN0YdsXKLZR8d9WREVjBYiUS5/93XhcsHa9w==}
+  '@tnotesjs/kb@0.5.9':
+    resolution: {integrity: sha512-yU67KVynRiNdNqjNDvA5hoD7ifsW/VEVK6siBk1lE+fhlcGoqB0Ewc/aWKGzNlVnZUOgdnnoN+lu1wwz4Ws4nA==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
@@ -837,13 +837,13 @@ packages:
     resolution: {integrity: sha512-hIghNAuhW/c+4MsyhEQSXaGJN+AxZCfAPfs12fi8bskVaIJ+KOF3MM+vYBkmwo4ASTOICKaavOulQk72kg3nrw==}
     engines: {node: '>=18.0.0'}
 
-  '@tnotesjs/ssg@0.4.11':
-    resolution: {integrity: sha512-Q3gkvO3oPKhnqzIu5HKW0oNI6OW2r5RXKKV5rWilEdCHpCqySTuqWz3+UHUxYQqfLjiLz/1AmkBm5hLMx9PtuQ==}
+  '@tnotesjs/ssg@0.4.12':
+    resolution: {integrity: sha512-kAnoZpe2fRXXGiw8FtGZ5f4L7PyVnOu3Gv8bC6W17EcJqk423QX628sJq5bMYo5K6tux+xjonvCiIPshlJ8nhQ==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
-  '@tnotesjs/ui@0.4.9':
-    resolution: {integrity: sha512-pwnHWDqrG2V5SREETqV2kOZi8fdOwshRcgBg0OvbJToNqhfzoXSfTY9fHURlrntfdOguzUJRjvZWKwy2vZCftQ==}
+  '@tnotesjs/ui@0.4.10':
+    resolution: {integrity: sha512-/8C6SYLw+hUcDou0bMdpZ/zJR5ufxduDmo8N8Yf0RExZw4DehjJCBugo+PJXjaK/IfNiMN9qIVag37u3GSJfkA==}
     engines: {node: '>=18.0.0'}
     peerDependencies:
       vue: ^3.5.0
@@ -2909,19 +2909,19 @@ snapshots:
 
   '@shikijs/vscode-textmate@10.1.0': {}
 
-  '@tnotesjs/kb@0.5.8':
+  '@tnotesjs/kb@0.5.9':
     dependencies:
       gray-matter: 4.0.3
 
   '@tnotesjs/mindmap-core@0.2.5': {}
 
-  '@tnotesjs/ssg@0.4.11(@types/markdown-it@14.2.0)(sass@1.108.1)(yaml@2.9.0)':
+  '@tnotesjs/ssg@0.4.12(@types/markdown-it@14.2.0)(sass@1.108.1)(yaml@2.9.0)':
     dependencies:
       '@mdit-vue/plugin-component': 2.1.4
       '@mdit-vue/plugin-frontmatter': 2.1.4
       '@mdit-vue/plugin-sfc': 2.1.4
-      '@tnotesjs/kb': 0.5.8
-      '@tnotesjs/ui': 0.4.9(vue@3.5.44)
+      '@tnotesjs/kb': 0.5.9
+      '@tnotesjs/ui': 0.4.10(vue@3.5.44)
       '@vitejs/plugin-vue': 6.0.10(vite@7.3.7(sass-embedded@1.107.1)(sass@1.108.1)(yaml@2.9.0))(vue@3.5.44)
       '@vue/server-renderer': 3.5.44
       github-slugger: 2.0.0
@@ -2955,7 +2955,7 @@ snapshots:
       - typescript
       - yaml
 
-  '@tnotesjs/ui@0.4.9(vue@3.5.44)':
+  '@tnotesjs/ui@0.4.10(vue@3.5.44)':
     dependencies:
       '@excalidraw/excalidraw': 0.18.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@tnotesjs/mindmap-core': 0.2.5

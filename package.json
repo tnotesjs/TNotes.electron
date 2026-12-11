@@ -8,8 +8,8 @@
     "tn:preview": "tnotes-ssg preview"
   },
   "devDependencies": {
-    "@tnotesjs/kb": "^0.5.8",
-    "@tnotesjs/ssg": "^0.4.11"
+    "@tnotesjs/kb": "^0.5.9",
+    "@tnotesjs/ssg": "^0.4.12"
   },
   "packageManager": "pnpm@11.10.0",
   "engines": {
