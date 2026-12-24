@@ -12,8 +12,8 @@ importers:
         specifier: ^0.5.9
         version: 0.5.9
       '@tnotesjs/ssg':
-        specifier: ^0.4.16
-        version: 0.4.16(@types/markdown-it@14.2.0)(sass@1.109.0)
+        specifier: ^0.4.17
+        version: 0.4.17(@types/markdown-it@14.2.0)(sass@1.109.0)
 
 packages:
 
@@ -835,13 +835,13 @@ packages:
     resolution: {integrity: sha512-hIghNAuhW/c+4MsyhEQSXaGJN+AxZCfAPfs12fi8bskVaIJ+KOF3MM+vYBkmwo4ASTOICKaavOulQk72kg3nrw==}
     engines: {node: '>=18.0.0'}
 
-  '@tnotesjs/ssg@0.4.16':
-    resolution: {integrity: sha512-Ye5LQLxcxfS2w/Qwg8PI348CwVnzWPRdwEPP0+EumgL/10KnzQCrQpiNoerF4JRzC9UsV9PmVro89QMT33oyUQ==}
+  '@tnotesjs/ssg@0.4.17':
+    resolution: {integrity: sha512-SfnvEYQbUi2oC8OcbHiFN9vAk9o3iQrnmiIYX22AgkMLuxlTjoJ88xKX8UuzQ8n/iFob7Yw7oZgxPsJxtGRDBQ==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
-  '@tnotesjs/ui@0.4.13':
-    resolution: {integrity: sha512-8GaUknIsySF1wzyVUUGf4Dgs7yb4OjXncCz0meJd3U9oJCOWMUSKd8j4N2tlYIhSPhNWsiYwOhvFmNKB1zRp4w==}
+  '@tnotesjs/ui@0.4.14':
+    resolution: {integrity: sha512-vRfBRA3jrToL2GhU9tkFNdLdGRXYhlqDhej3iF7c1yUcs/Jj5W+jnI4hoE8Rqh8lYzRE71YTT86XmkSh3qOnPg==}
     engines: {node: '>=18.0.0'}
     peerDependencies:
       vue: ^3.5.0
@@ -2878,13 +2878,13 @@ snapshots:
 
   '@tnotesjs/mindmap-core@0.2.5': {}
 
-  '@tnotesjs/ssg@0.4.16(@types/markdown-it@14.2.0)(sass@1.109.0)':
+  '@tnotesjs/ssg@0.4.17(@types/markdown-it@14.2.0)(sass@1.109.0)':
     dependencies:
       '@mdit-vue/plugin-component': 2.1.4
       '@mdit-vue/plugin-frontmatter': 2.1.4
       '@mdit-vue/plugin-sfc': 2.1.4
       '@tnotesjs/kb': 0.5.9
-      '@tnotesjs/ui': 0.4.13(vue@3.5.44)
+      '@tnotesjs/ui': 0.4.14(vue@3.5.44)
       '@vitejs/plugin-vue': 6.0.10(vite@7.3.7(sass-embedded@1.107.1)(sass@1.109.0))(vue@3.5.44)
       '@vue/server-renderer': 3.5.44
       github-slugger: 2.0.0
@@ -2918,7 +2918,7 @@ snapshots:
       - typescript
       - yaml
 
-  '@tnotesjs/ui@0.4.13(vue@3.5.44)':
+  '@tnotesjs/ui@0.4.14(vue@3.5.44)':
     dependencies:
       '@excalidraw/excalidraw': 0.18.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@tnotesjs/mindmap-core': 0.2.5
